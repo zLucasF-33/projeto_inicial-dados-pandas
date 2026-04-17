@@ -1,0 +1,9 @@
+id,nome,idade,cidade,doenca,consultas,valor_gasto
+1,Ana,23,Manaus,Gripe,2,150
+2,João,45,Manaus,Diabetes,5,1200
+3,Carlos,34,Itacoatiara,Hipertensão,3,800
+4,Marina,29,Manaus,Gripe,1,80
+5,Pedro,60,Parintins,Diabetes,6,2000
+6,Lucas,40,Manaus,Hipertensão,4,950
+7,Julia,22,Itacoatiara,Gripe,2,120
+8,Rafael,50,Parintins,Diabetes,7,2500
